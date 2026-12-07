@@ -1,0 +1,1054 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fbf3ee">
+
+<title>Untuk Sayang ♡</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --cream: #fbf3ee;
+  --pink: #efd8d4;
+  --rose: #b87980;
+  --dark: #68464d;
+  --gold: #b99a65;
+  --white: #fffaf6;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--cream);
+  color: var(--dark);
+  font-family: 'DM Sans', sans-serif;
+  overflow-x: hidden;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+}
+
+.script {
+  font-family: 'Great Vibes', cursive;
+  color: var(--rose);
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.gold-line {
+  width: 55px;
+  height: 1px;
+  background: var(--gold);
+  margin: 22px auto;
+}
+
+.eyebrow {
+  font-size: 10px;
+  letter-spacing: 4px;
+  color: var(--gold);
+  text-transform: uppercase;
+}
+
+/* PEMBUKA */
+
+#opening {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 30px 20px;
+  position: relative;
+  overflow: hidden;
+
+  background:
+    radial-gradient(circle at 15% 15%, #f1d8d3, transparent 40%),
+    radial-gradient(circle at 90% 85%, #ead2cf, transparent 40%),
+    var(--cream);
+}
+
+#opening::before {
+  content: "✿";
+  position: absolute;
+  font-size: 170px;
+  color: #c89b91;
+  opacity: .25;
+  top: -35px;
+  left: -35px;
+}
+
+#opening::after {
+  content: "❀";
+  position: absolute;
+  font-size: 160px;
+  color: #c89b91;
+  opacity: .25;
+  bottom: -30px;
+  right: -30px;
+}
+
+.opening-content {
+  position: relative;
+  z-index: 2;
+  max-width: 650px;
+  animation: fadeUp 1.4s ease;
+}
+
+.heart {
+  font-size: 35px;
+  color: var(--rose);
+  animation: pulse 2s infinite;
+  margin-bottom: 25px;
+}
+
+.opening-content h1 {
+  font-size: clamp(42px, 9vw, 80px);
+  line-height: 1.2;
+  margin: 22px 0;
+}
+
+.opening-content h1 span {
+  display: block;
+  font-family: 'Great Vibes', cursive;
+  color: var(--rose);
+  font-size: 1.3em;
+}
+
+.opening-content p {
+  max-width: 390px;
+  margin: auto;
+  color: #947a79;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.open-btn {
+  background: var(--rose);
+  color: white;
+  padding: 15px 32px;
+  border: none;
+  border-radius: 40px;
+  margin-top: 32px;
+  letter-spacing: 1px;
+  font-size: 11px;
+  box-shadow: 0 10px 25px #b8798030;
+  transition: .3s;
+}
+
+.open-btn:hover {
+  background: var(--dark);
+  transform: translateY(-4px);
+}
+
+/* KONTROL MUSIK */
+
+.music-control {
+  position: fixed;
+  z-index: 50;
+  top: 15px;
+  right: 15px;
+  display: none;
+  align-items: center;
+  gap: 9px;
+  background: #fffaf2ee;
+  color: var(--dark);
+  padding: 11px 16px;
+  border: 1px solid #e7d4ca;
+  border-radius: 30px;
+  font-size: 11px;
+  backdrop-filter: blur(10px);
+}
+
+.music-dot {
+  width: 7px;
+  height: 7px;
+  background: var(--rose);
+  border-radius: 50%;
+}
+
+.music-control.playing .music-dot {
+  animation: pulse 1s infinite;
+}
+
+/* ISI WEBSITE */
+
+#main {
+  display: none;
+}
+
+section {
+  padding: 90px 22px;
+  text-align: center;
+  position: relative;
+}
+
+.section-title {
+  font-size: clamp(32px, 7vw, 48px);
+  margin: 16px 0;
+}
+
+.section-desc {
+  max-width: 490px;
+  margin: auto;
+  color: #947d79;
+  font-size: 13px;
+  line-height: 2;
+}
+
+/* PERKENALAN */
+
+.intro {
+  min-height: 75vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: var(--white);
+}
+
+.intro h2 {
+  font-size: clamp(38px, 8vw, 65px);
+  line-height: 1.4;
+}
+
+.intro h2 span {
+  font-family: 'Great Vibes', cursive;
+  color: var(--rose);
+  font-size: 1.35em;
+}
+
+/* GALERI */
+
+.gallery-section {
+  background: #f2e4df;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  max-width: 760px;
+  margin: 45px auto 0;
+}
+
+.polaroid {
+  background: #fffdf9;
+  padding: 9px 9px 18px;
+  box-shadow: 0 12px 30px #795b5015;
+  transform: rotate(-2deg);
+  transition: .35s;
+}
+
+.polaroid:nth-child(even) {
+  transform: rotate(2deg) translateY(12px);
+}
+
+.polaroid:hover {
+  transform: rotate(0) translateY(-5px) scale(1.02);
+}
+
+.polaroid img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  display: block;
+  background: #eadbd5;
+}
+
+.polaroid p {
+  font-family: 'Great Vibes', cursive;
+  color: var(--rose);
+  font-size: 23px;
+  margin-top: 12px;
+}
+
+/* KENANGAN */
+
+.memories {
+  background: var(--cream);
+}
+
+.timeline {
+  max-width: 520px;
+  margin: 45px auto 0;
+  text-align: left;
+  border-left: 1px solid #d8bda9;
+  padding-left: 30px;
+}
+
+.timeline-item {
+  position: relative;
+  padding-bottom: 35px;
+}
+
+.timeline-item::before {
+  content: "♡";
+  position: absolute;
+  left: -39px;
+  top: 0;
+  color: var(--rose);
+  font-size: 18px;
+  background: var(--cream);
+}
+
+.timeline-item h3 {
+  color: var(--rose);
+  font-size: 21px;
+  margin-bottom: 9px;
+}
+
+.timeline-item p {
+  font-size: 13px;
+  line-height: 1.9;
+  color: #947d79;
+}
+
+/* SURAT */
+
+.letter-section {
+  background:
+    radial-gradient(circle at top right, #efd8d2, transparent 40%),
+    #f5e7e2;
+}
+
+.envelope {
+  max-width: 520px;
+  margin: 45px auto 0;
+  padding: 38px 24px;
+  background: #fffaf4;
+  border: 1px solid #d6b9a6;
+  box-shadow: 0 15px 45px #9c716c20;
+}
+
+.envelope-icon {
+  font-size: 48px;
+  color: var(--rose);
+  margin-bottom: 15px;
+}
+
+.envelope h3 {
+  font-size: 25px;
+}
+
+.envelope p {
+  color: #9d827c;
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+.letter-btn {
+  background: var(--dark);
+  color: white;
+  border: none;
+  padding: 14px 27px;
+  border-radius: 30px;
+  margin-top: 24px;
+  font-size: 11px;
+}
+
+.letter-content {
+  display: none;
+  max-width: 520px;
+  margin: 20px auto 0;
+  background: #fffdf8;
+  border: 1px solid #e6d3c4;
+  padding: clamp(25px, 6vw, 45px);
+  text-align: left;
+  line-height: 2;
+  color: #80676a;
+  font-size: 13px;
+  box-shadow: 0 10px 35px #9c716c12;
+  animation: fadeUp .8s ease;
+}
+
+.letter-content h3 {
+  color: var(--rose);
+  font-size: 29px;
+  margin-bottom: 18px;
+}
+
+.letter-content p {
+  margin-bottom: 16px;
+}
+
+.signature {
+  font-family: 'Great Vibes', cursive;
+  color: var(--rose);
+  font-size: 34px;
+  margin-top: 25px;
+}
+
+/* ULANG TAHUN */
+
+.birthday {
+  background: var(--white);
+}
+
+.cake {
+  font-size: 95px;
+  margin: 30px 0;
+  animation: float 3s infinite ease-in-out;
+}
+
+.wish {
+  font-family: 'Great Vibes', cursive;
+  font-size: 42px;
+  color: var(--rose);
+  margin: 20px 0;
+}
+
+.wish-btn {
+  background: var(--rose);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 14px 28px;
+  font-size: 12px;
+  margin-top: 15px;
+}
+
+.wish-message {
+  display: none;
+  margin: 25px auto 0;
+  max-width: 400px;
+  color: var(--rose);
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+/* PENUTUP */
+
+.final-section {
+  background: #6b4850;
+  color: white;
+  padding: 105px 25px;
+}
+
+.final-section .eyebrow {
+  color: #e6c69b;
+}
+
+.final-section h2 {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(45px, 10vw, 75px);
+  color: #f2d5d0;
+  margin: 25px 0;
+}
+
+.final-section p {
+  max-width: 450px;
+  margin: auto;
+  line-height: 2;
+  font-size: 13px;
+  color: #f0dfda;
+}
+
+.final-from {
+  font-family: 'Great Vibes', cursive;
+  font-size: 34px;
+  color: #eac6a1;
+  margin-top: 35px;
+}
+
+footer {
+  background: #563b42;
+  color: #d9bdb7;
+  padding: 25px;
+  text-align: center;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+/* ANIMASI */
+
+.petal, .confetti {
+  position: fixed;
+  top: -30px;
+  pointer-events: none;
+  z-index: 60;
+  animation: fall linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(700deg);
+    opacity: .1;
+  }
+}
+
+@keyframes pulse {
+  50% { transform: scale(1.18); opacity: .7; }
+}
+
+@keyframes float {
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media(max-width:520px) {
+  section {
+    padding: 70px 18px;
+  }
+
+  .gallery {
+    gap: 12px;
+  }
+
+  .polaroid {
+    padding: 7px 7px 14px;
+  }
+
+  .polaroid img {
+    height: 175px;
+  }
+
+  .polaroid p {
+    font-size: 19px;
+  }
+
+  .letter-content {
+    font-size: 12px;
+  }
+
+  .music-control {
+    top: 10px;
+    right: 10px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HALAMAN PEMBUKA -->
+
+<div id="opening">
+  <div class="opening-content">
+
+    <div class="heart">♡</div>
+
+    <div class="eyebrow">
+      SEBUAH KEJUTAN KECIL UNTUKMU
+    </div>
+
+    <h1>
+      Selamat Ulang Tahun,
+      <span>Sayang</span>
+    </h1>
+
+    <div class="gold-line"></div>
+
+    <p>
+      Ada seseorang yang ingin membuat hari ini
+      terasa sedikit lebih istimewa untukmu.
+      Sudah siap membuka kejutan kecil ini?
+    </p>
+
+    <button class="open-btn" onclick="openWebsite()">
+      BUKA KEJUTANMU ♡
+    </button>
+
+    <p style="margin-top:25px;font-size:10px;letter-spacing:2px">
+      DENGAN PENUH KASIH, ABANG
+    </p>
+
+  </div>
+</div>
+
+<!-- MUSIK -->
+
+<button class="music-control" id="musicControl" onclick="toggleMusic()">
+  <span class="music-dot"></span>
+  <span id="musicLabel">PUTAR MUSIK</span>
+</button>
+
+<audio id="music" src="sempurna.mp3" loop preload="none"></audio>
+
+<!-- ISI WEBSITE -->
+
+<main id="main">
+
+  <!-- PEMBUKA ISI -->
+
+  <section class="intro">
+
+    <div class="eyebrow">HARI ISTIMEWA UNTUKMU</div>
+
+    <h2>
+      Hari ini tentang
+      <br>
+      <span>dirimu, Sayang.</span>
+    </h2>
+
+    <div class="gold-line"></div>
+
+    <p class="section-desc">
+      Satu tahun bertambah, satu babak baru dimulai.
+      Semoga perjalananmu ke depan dipenuhi
+      kebahagiaan, cerita indah, dan banyak alasan
+      untuk terus tersenyum.tetapp teruss bersama ya sayangg, apa punn rintangan di depan kitaa hadapii bersamaa, 
+      jangann sungkan buat minta maaf yaa kita ceritaa kalo ada masalah yang ganjell, lovee youuu sayangg 🫶🫶🫶
+      adekk harapann terakhirr abangg 🤍🤍🤍
+    </p>
+
+  </section>
+
+  <!-- GALERI FOTO -->
+
+  <section class="gallery-section">
+
+    <div class="eyebrow">POTONGAN CERITA KITA</div>
+
+    <h2 class="section-title">
+      Kenangan yang Berarti
+    </h2>
+
+    <p class="section-desc">
+      Beberapa momen mungkin terlihat sederhana,
+      tetapi justru hal-hal kecil seperti inilah
+      yang membuat sebuah cerita terasa istimewa.
+    </p>
+
+    <div class="gallery">
+      <div class="polaroid">
+        <img src="foto1.webp.jpeg" alt="Kenangan pertama">
+        <p>Senyum sederhana yang selalu Abang suka ♡</p>
+      </div>
+
+      <div class="polaroid">
+        <img src="foto2.webp.jpeg" alt="Kenangan kedua">
+        <p>Di antara banyak hal indah, kamu salah satunya ♡</p>
+      </div>
+
+      <div class="polaroid">
+        <img src="foto3.webp.jpeg" alt="Kenangan ketiga">
+        <p>Satu kenangan lagi yang ingin selalu Abang ingat</p>
+      </div>
+    </div>
+
+    <p style="font-size:10px;color:#a48b82;margin-top:35px">
+      SETIAP FOTO MENYIMPAN CERITA
+    </p>
+
+  </section>
+
+  <!-- TIMELINE -->
+
+  <section class="memories">
+
+    <div class="eyebrow">SEBUAH PERJALANAN</div>
+
+    <h2 class="section-title">
+      Cerita Kita Belum Selesai
+    </h2>
+
+    <p class="section-desc">
+      Tidak semua cerita harus dimulai dengan sesuatu
+      yang luar biasa. Terkadang, hal sederhana
+      justru menjadi awal dari sesuatu yang berharga.
+    </p>
+
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <h3>Awal Cerita</h3>
+        <p>
+          Sebuah pertemuan sederhana yang perlahan
+          menghadirkan cerita baru dalam kehidupan.
+        </p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>Momen-Momen Kecil</h3>
+        <p>
+          Percakapan, tawa, perhatian, dan kenangan
+          yang mungkin sederhana, tetapi punya arti.
+        </p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>Masih Banyak yang Menanti</h3>
+        <p>
+          Masih ada banyak cerita yang belum ditulis,
+          tempat yang belum dikunjungi, dan
+          kebahagiaan yang menunggu untuk ditemukan.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- SURAT -->
+
+  <section class="letter-section">
+
+    <div class="eyebrow">DARI HATI YANG PALING DALAM</div>
+
+    <h2 class="section-title">
+      Sepucuk Surat Untukmu
+    </h2>
+
+    <p class="section-desc">
+      Ada beberapa hal yang rasanya lebih baik
+      disampaikan melalui tulisan.
+    </p>
+
+    <div class="envelope">
+
+      <div class="envelope-icon">✉</div>
+
+      <h3>Untuk Adek Tersayang</h3>
+
+      <p>
+        Sebuah surat kecil yang ditulis khusus untukmu.
+      </p>
+
+      <button class="letter-btn" id="letterBtn" onclick="openLetter()">
+        BUKA SURATNYA ♡
+      </button>
+
+    </div>
+
+    <div class="letter-content" id="letterContent">
+
+      <h3>Untuk Adek,</h3>
+
+      <p>
+        Selamat ulang tahun, sayang.
+      </p>
+
+      <p>
+        Hari ini adalah hari yang begitu spesial,
+        karena seseorang yang begitu berarti bagi Abang
+        sedang merayakan hari kelahirannya.
+        Dan seseorang itu adalah kamu.
+      </p>
+
+      <p>
+        Abang mungkin bukan seseorang yang selalu
+        pandai mengungkapkan perasaan lewat kata-kata.
+        Terkadang ada begitu banyak hal yang ingin
+        Abang sampaikan, tetapi sulit menemukan
+        kalimat yang tepat.
+      </p>
+
+      <p>
+        Namun, ada satu hal yang ingin selalu kamu tahu:
+        Abang bersyukur bisa mengenalmu dan menjadi
+        bagian dari perjalanan hidupmu.
+      </p>
+
+      <p>
+        Di usiamu yang baru ini, Abang berharap
+        kamu selalu diberikan kebahagiaan,
+        kesehatan, dan kemudahan dalam setiap langkah.
+        Semoga semua impian yang selama ini kamu
+        perjuangkan perlahan menemukan jalannya.
+      </p>
+
+      <p>
+        Abang tidak berharap hidupmu selalu berjalan
+        sempurna. Abang hanya berharap ketika hari-hari
+        terasa berat, kamu tidak pernah lupa bahwa
+        dirimu begitu berharga.
+      </p>
+
+      <p>
+        Tetaplah menjadi Adek yang Abang kenal.
+        Jangan berhenti tersenyum, jangan takut
+        bermimpi, dan jangan pernah merasa bahwa
+        kamu harus menjadi orang lain untuk dicintai.
+      </p>
+
+      <p>
+        Terima kasih sudah hadir dalam hidup Abang.
+        Terima kasih untuk setiap tawa, cerita,
+        perhatian, dan hal-hal sederhana yang mungkin
+        tidak kamu sadari begitu berarti bagi Abang.
+      </p>
+
+      <p>
+        Abang berharap masih ada banyak cerita indah
+        yang bisa kita tulis bersama.
+        Bukan hanya hari ini, tetapi juga di hari-hari
+        yang akan datang.
+      </p>
+
+      <p>
+        Sekali lagi, selamat ulang tahun, Sayang.
+        Semoga dunia selalu punya cara untuk
+        memperlakukanmu dengan baik.
+      </p>
+
+      <p>
+        Jangan pernah lupa betapa berharganya dirimu.
+        Teruslah tumbuh, teruslah bersinar,
+        dan tetaplah menjadi dirimu sendiri.
+      </p>
+
+      <div class="signature">
+        Dengan penuh kasih,
+        <br>
+        Abang ♡
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- KEJUTAN ULANG TAHUN -->
+
+  <section class="birthday">
+
+    <div class="eyebrow">SATU PERMINTAAN TERAKHIR</div>
+
+    <h2 class="section-title">
+      Buatlah Sebuah Harapan
+    </h2>
+
+    <p class="section-desc">
+      Pejamkan matamu sejenak.
+      Pikirkan satu harapan yang ingin kamu wujudkan.
+      Semoga suatu hari nanti, kamu bisa tersenyum
+      karena semuanya telah menjadi kenyataan.
+    </p>
+
+    <div class="cake">🎂</div>
+
+    <div class="wish">
+      Jadikan tahun ini lebih indah.
+    </div>
+
+    <button class="wish-btn" onclick="makeWish()">
+      AKU SUDAH MEMBUAT HARAPAN ✨
+    </button>
+
+    <div class="wish-message" id="wishMessage">
+      Semoga setiap doa baikmu menemukan jalannya.
+      <br>
+      Selamat ulang tahun, Sayang! ♡
+    </div>
+
+  </section>
+
+  <!-- PENUTUP -->
+
+  <section class="final-section">
+
+    <div class="eyebrow">SAMPAI CERITA BERIKUTNYA</div>
+
+    <h2>Untukmu, Selalu.</h2>
+
+    <div class="gold-line"></div>
+
+    <p>
+      Jika Abang bisa memberikan satu hal kepadamu,
+      Abang ingin memberikan kemampuan untuk melihat
+      dirimu melalui mata Abang. Dengan begitu, kamu akan
+      mengerti betapa istimewa dan berharganya dirimu.
+    </p>
+
+    <div class="final-from">
+      Dengan cinta, Abang ♡
+    </div>
+
+  </section>
+
+  <footer>
+    DIBUAT DENGAN PENUH KASIH UNTUK SAYANG
+    <br><br>
+    © ABANG
+  </footer>
+
+</main>
+
+<script>
+
+const music = document.getElementById("music");
+const musicControl = document.getElementById("musicControl");
+const musicLabel = document.getElementById("musicLabel");
+
+let petalInterval = null;
+
+function openWebsite() {
+
+  document.getElementById("opening").style.display = "none";
+
+  document.getElementById("main").style.display = "block";
+
+  musicControl.style.display = "flex";
+
+  music.play().then(() => {
+    updateMusic();
+  }).catch(() => {
+    musicLabel.textContent = "PUTAR MUSIK";
+  });
+
+  window.scrollTo(0, 0);
+
+  startPetals();
+
+}
+
+function toggleMusic() {
+
+  if (music.paused) {
+
+    music.play().then(updateMusic).catch(() => {});
+
+  } else {
+
+    music.pause();
+    updateMusic();
+
+  }
+
+}
+
+function updateMusic() {
+
+  const playing = !music.paused;
+
+  musicLabel.textContent = playing
+    ? "JEDA MUSIK"
+    : "PUTAR MUSIK";
+
+  musicControl.classList.toggle("playing", playing);
+
+}
+
+function openLetter() {
+
+  const letter = document.getElementById("letterContent");
+
+  letter.style.display = "block";
+
+  document.getElementById("letterBtn").style.display = "none";
+
+  setTimeout(() => {
+
+    letter.scrollIntoView({
+      behavior: "smooth",
+      block: "center"
+    });
+
+  }, 150);
+
+}
+
+function makeWish() {
+
+  const message = document.getElementById("wishMessage");
+
+  message.style.display = "block";
+
+  message.scrollIntoView({
+    behavior: "smooth",
+    block: "center"
+  });
+
+  for (let i = 0; i < 70; i++) {
+    createConfetti();
+  }
+
+}
+
+function startPetals() {
+
+  if (petalInterval) return;
+
+  petalInterval = setInterval(() => {
+
+    const petal = document.createElement("div");
+
+    petal.className = "petal";
+
+    petal.textContent = ["✿", "❀", "♡", "✧"][
+      Math.floor(Math.random() * 4)
+    ];
+
+    petal.style.left = Math.random() * 100 + "vw";
+
+    petal.style.fontSize =
+      (12 + Math.random() * 17) + "px";
+
+    petal.style.animationDuration =
+      (5 + Math.random() * 5) + "s";
+
+    petal.style.color = "#c88d96";
+
+    document.body.appendChild(petal);
+
+    setTimeout(() => petal.remove(), 10000);
+
+  }, 800);
+
+}
+
+function createConfetti() {
+
+  const item = document.createElement("div");
+
+  item.className = "confetti";
+
+  item.textContent = ["✦", "♡", "✧", "❀"][
+    Math.floor(Math.random() * 4)
+  ];
+
+  item.style.left = Math.random() * 100 + "vw";
+
+  item.style.fontSize =
+    (12 + Math.random() * 18) + "px";
+
+  item.style.color = [
+    "#b87980",
+    "#d4b47b",
+    "#e8b7b5",
+    "#ffffff"
+  ][Math.floor(Math.random() * 4)];
+
+  item.style.animationDuration =
+    (3 + Math.random() * 3) + "s";
+
+  document.body.appendChild(item);
+
+  setTimeout(() => item.remove(), 6500);
+
+}
+
+</script>
+
+</body>
+</html>
